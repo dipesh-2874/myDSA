@@ -1,10 +1,3 @@
-#include <algorithm>
-#include <iostream>
-#include <utility>
-#include <vector>
-
-using namespace std;
-
 class Solution {
 public:
     vector<int> twoSum(vector<int>& nums, int target) {
@@ -23,20 +16,3 @@ public:
         return {-1, -1};
     }
 };
-
-int main() {
-    int n, target;
-    cin >> n;
-
-    vector<int> nums(n);
-    for (int i = 0; i < n; i++) {
-        cin >> nums[i];
-    }
-    cin >> target;
-
-    Solution solution;
-    vector<int> indices = solution.twoSum(nums, target);
-
-    cout << indices[0] << " " << indices[1] << "\n";
-    return 0;
-}
