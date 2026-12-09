@@ -1,0 +1,6 @@
+# Where to use which file
+
+- array/longest_common_prefix.cpp -> leetcode 14
+- array/minimum_avg_diff.cpp -> leetcode 2256 (08/12/26)
+- array/two_sum.cpp -> leetcode 1
+- array/match_subs_after_replace.cpp -> leetcode 2301 (09/12/26)
