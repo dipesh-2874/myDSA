@@ -7,3 +7,4 @@
 - array/minimum_avg_diff.cpp -> leetcode 2256 (08/12/26)
 - array/replace_element_in_array.cpp -> leetcode 2295 (10/12/26)
 - array/match_subs_after_replace.cpp -> leetcode 2301 (09/12/26)
+- two_pointer/sub_array_after_1_replacement.cpp -> leetcode 3983 (11/12/26)
